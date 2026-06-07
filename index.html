@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet">
+    <title>Password Generator</title>
+</head>
+<body>
+    <div class="container">
+        <h1>RANDOM PASSWORD GENERATOR</h1>
+
+        <div class="inputbox">
+            <input type="text" class="Passbox" id="Passbox">
+            <span class="material-icons" id="copyicon">content_copy</span>
+        </div>
+
+        <input type="range" min="4" max="20" value="8" id="inputslider">
+
+           <div class="row">
+            <p>Password Length</p>
+           <span id="slidervalue"></span>
+           </div>
+<div class="row">
+    <label for="LowerCase">
+        Include LowerCase Letters (a-z)
+        <input type="checkbox" name="LowerCase" id="LowerCase">
+    </label>
+</div>
+
+<div class="row">
+    <label for="UpperCase">
+        Include UpperCase Letters (A-Z)
+        <input type="checkbox" name="UpperCase" id="UpperCase">
+    </label>
+</div>
+
+<div class="row">
+    <label for="Numbers">
+        Include Numbers (0-9)
+        <input type="checkbox" name="Numbers" id="Numbers">
+    </label>
+</div>
+
+<div class="row">
+    <label for="Symbols">
+        Include Symbols (!@$)
+        <input type="checkbox" name="Symbols" id="Symbols">
+    </label>
+</div>
+           <button type = "button" class="genBTN" id="genbutton">Generate Password</button>
+           <script src="script.js"></script>
+    
+   
+</body>
+</html>
